@@ -2,8 +2,6 @@
 
 A command-line Python tool that automates the common steps of a machine learning workflow: inspecting a CSV file, cleaning and encoding the data, scaling it, finding the most relevant feature, training a model and reporting its performance.
 
-Built as Project 02 for the Artificial Intelligence course (CIC-201) at UIT University.
-
 ## Features
 
 - **Dataset overview:** shows columns, data types and non-null counts.
@@ -86,7 +84,3 @@ Dataset: 150 rows, 4 numeric features and 1 text target.
 - Input must be a CSV file with unique column names.
 - The user must specify the target column.
 - A missing value in a text target column is currently encoded as a separate class. In the classification example above, this adds a fourth class and affects the reported metrics.
-
-## Author
-
-**Umar Ayaz**
